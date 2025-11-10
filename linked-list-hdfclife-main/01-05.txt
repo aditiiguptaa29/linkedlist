@@ -1,0 +1,5 @@
+1. O(1)
+2. A data structures where elements are connected using pointers or references
+3. Delete of node requires modification of only one pointer
+4. O(n)
+5. O(n)
